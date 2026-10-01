@@ -1,4 +1,3 @@
-# File: Security-Principles.md
 
 # Security Principles
 
