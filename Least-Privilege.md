@@ -1,5 +1,3 @@
-# File: Least-Privilege.md
-
 # Least Privilege
 
 **Definition:** The principle of least privilege means giving people and systems only the access rights they need, only when they need them, and only for as long as they need them.
