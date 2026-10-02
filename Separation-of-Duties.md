@@ -1,4 +1,3 @@
-# File: Separation-of-Duties.md
 
 # Separation of Duties
 
