@@ -1,4 +1,3 @@
-# File: Secure-by-Design.md
 
 # Secure by Design
 
