@@ -1,4 +1,3 @@
-# File: Security-by-Obscurity.md
 
 # Security by Obscurity
 
