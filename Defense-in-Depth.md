@@ -1,5 +1,3 @@
-# File: Defense-in-Depth.md
-
 # Defense in Depth
 
 **Definition:** Defense in depth is the practice of using multiple, independent security layers so that no single failure can compromise the entire system.
